@@ -13,7 +13,7 @@ export const PROFILE = {
     'Dart Enthusiast',
   ],
   tagline:
-    'I build beautiful, high-performance cross-platform apps with Flutter & Dart. Currently crafting YatraX — an eco-based trails app for exploring Nepal.',
+    'I build beautiful, high-performance cross-platform apps with Flutter & Dart. Currently crafting Nepscape — an eco-based trails app for exploring Nepal.',
   location: 'Lalitpur-Nepal',
   availability: 'Flutter Developer @ Neutrotex',
   email: 'keshabdahal008@gmail.com',
