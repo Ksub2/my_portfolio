@@ -25,7 +25,7 @@ export const PROFILE = {
   instagram: 'https://www.instagram.com/keshab_yo/',
   resume: '/keshab_resume.pdf', 
   about:
-    "I'm a Flutter developer at Neutrotex, where I'm currently building YatraX — an eco-based trails app that helps people discover and explore Nepal's natural routes. I love turning ideas into polished, production-ready apps that ship on iOS and Android from a single codebase. From clean architecture and smooth animations to scalable state management, I care about the details that make apps feel effortless.",
+    "I'm a Flutter developer at Neutrotex, where I'm currently building Nepscape — an eco-based trails app that helps people discover and explore Nepal's natural routes. I love turning ideas into polished, production-ready apps that ship on iOS and Android from a single codebase. From clean architecture and smooth animations to scalable state management, I care about the details that make apps feel effortless.",
   stats: [
     { value: 15, suffix: '+', label: 'Apps Built' },
     { value: 1, suffix: '+', label: 'Years with Flutter' },
