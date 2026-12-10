@@ -50,7 +50,7 @@ export const STACK = [
   },
   {
     group: 'Tooling',
-    items: ['Git', 'CI/CD', 'Codemagic', 'Figma', 'Postman', 'VS Code', 'Android Studio', 'Xcode','Grok-Build'],
+    items: ['Git', 'CI/CD', 'Codemagic', 'Figma', 'Postman', 'VS Code','Xcode', 'Android Studio', 'Grok-Build'],
   },
   {
     group:'Analytics & Monitoring',
